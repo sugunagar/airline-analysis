@@ -2,7 +2,7 @@
 
 Can machine learning predict whether an airline passenger will be satisfied? Yes — a tuned XGBoost model predicts it with **96.2% accuracy** (5-fold cross-validation).
 
-**Dashboard:** `index.html` + `images/` in this repo — not yet live on Pages (see Screenshot section).
+**Dashboard:** `index.html` in this repo — a one-page summary of the exploration and model results.
 **Notebook:** `airline_analysis.ipynb` in this repo
 
 ## 📜 Project Overview
@@ -63,9 +63,9 @@ Top drivers from the tuned XGBoost model (feature importance):
 
 Business travelers and higher classes skew satisfied, while the pattern is flatter across gender.
 
-## 📸 Dashboard Screenshot
+## 📸 Dashboard
 
-The full one-page dashboard — heatmap, distributions, box and density plots, satisfaction breakdowns, model table, and feature importance — is in this repo as `index.html` with charts in `images/`. It is **not live yet**: checked 2026-11-05, https://sugunagar.github.io/airline-analysis/ shows the repo README instead of the dashboard, and `images/heatmap.png` returns 404. To make it live, upload `index.html` + `images/` to the repo root and enable Pages, then restore the live link here.
+The one-page dashboard in `index.html` summarizes the analysis: correlation heatmap, distributions, box and density plots, satisfaction breakdowns, the model comparison table, and feature importance.
 
 ## 🛠 Tech Stack
 
